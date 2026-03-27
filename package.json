@@ -1,0 +1,14 @@
+{
+  "name": "sonder",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*", "services/*"],
+  "scripts": {
+    "mobile": "yarn workspace @sonder/mobile start",
+    "api": "yarn workspace @sonder/api dev",
+    "db:migrate": "yarn workspace @sonder/api db:migrate",
+    "db:seed": "yarn workspace @sonder/api db:seed"
+  },
+  "devDependencies": { "typescript": "^5.3.0" },
+  "engines": { "node": ">=18.0.0", "yarn": ">=1.22.0" }
+}
