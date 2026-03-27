@@ -1,0 +1,8 @@
+[build]
+builder = "NIXPACKS"
+buildCommand = "yarn install && yarn workspace @sonder/api build"
+
+[deploy]
+startCommand = "yarn workspace @sonder/api start"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
